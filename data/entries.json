@@ -478,5 +478,13 @@
     "license": "none",
     "verified": "2026-10-17",
     "last_commit": "2026-10-16"
+  },
+  {
+    "repo": "Luck-shun30/crawlpass",
+    "category": "audit",
+    "description": "Scans a site for AI-search readiness: 30 checks, a live edge test as three AI search crawlers, and llms.txt and JSON-LD generators. No paid keys. (by the author)",
+    "license": "MIT",
+    "verified": "2026-12-22",
+    "last_commit": "2026-12-21"
   }
 ]

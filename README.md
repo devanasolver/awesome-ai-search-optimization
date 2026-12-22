@@ -46,6 +46,7 @@ Point these at a website and get a list of problems. Some score AI-search readin
 - [Houseofmvps/claude-rank](https://github.com/Houseofmvps/claude-rank) ![stars](https://img.shields.io/github/stars/Houseofmvps/claude-rank?style=flat&label=%E2%98%85) - Claude Code plugin that finds why AI won't cite your site and fixes the discoverability files. 170+ rules. _(MIT)_
 - [houtini-ai/seo-audit](https://github.com/houtini-ai/seo-audit) ![stars](https://img.shields.io/github/stars/houtini-ai/seo-audit?style=flat&label=%E2%98%85) - MCP server for Claude that merges Search Console, a crawl, DataForSEO and Majestic data into one audit. Some data sources need their own accounts. _(Apache-2.0)_
 - [jianruntech/geo-score](https://github.com/jianruntech/geo-score) ![stars](https://img.shields.io/github/stars/jianruntech/geo-score?style=flat&label=%E2%98%85) - Gives your site a 0-100 AI-readiness score. Can also track citations weekly with your own API keys. CLI, GitHub Action, MCP. _(MIT)_
+- [Luck-shun30/crawlpass](https://github.com/Luck-shun30/crawlpass) ![stars](https://img.shields.io/github/stars/Luck-shun30/crawlpass?style=flat&label=%E2%98%85) - Scans a site for AI-search readiness: 30 checks, a live edge test as three AI search crawlers, and llms.txt and JSON-LD generators. No paid keys. (by the author) _(MIT)_
 - [mverab/eGEOagents](https://github.com/mverab/eGEOagents) ![stars](https://img.shields.io/github/stars/mverab/eGEOagents?style=flat&label=%E2%98%85) - GEO and AEO toolkit for improving content so AI answer engines pick it up. CLI, Claude Code and MCP. _(MIT)_
 - [OranAi-Ltd/orangeo-ai-visibility-skill](https://github.com/OranAi-Ltd/orangeo-ai-visibility-skill) ![stars](https://img.shields.io/github/stars/OranAi-Ltd/orangeo-ai-visibility-skill?style=flat&label=%E2%98%85) - Agent skill that checks robots.txt, llms.txt, schema and citation signals, and finds gaps against competitors. _(MIT)_
 - [puneetindersingh/open-seo-crawler](https://github.com/puneetindersingh/open-seo-crawler) ![stars](https://img.shields.io/github/stars/puneetindersingh/open-seo-crawler?style=flat&label=%E2%98%85) - Self-hosted crawler for technical SEO. Also checks that Googlebot and AI crawlers (GPTBot, PerplexityBot) see the same page. _(MIT)_
@@ -152,7 +153,3 @@ Please read [CONTRIBUTING.md](CONTRIBUTING.md). Short version: open a pull reque
 ## About
 
 Maintained by [@devanasolver](https://github.com/devanasolver), who also builds [AIRankWP](https://airankwp.com), a WordPress plugin for AI-search visibility. Listings are decided by the criteria in CONTRIBUTING, not by who owns the repo.
-
-## Support
-
-If you find this project useful, [buy me a coffee](https://buymeacoffee.com/isaac49).
