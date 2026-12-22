@@ -2,6 +2,7 @@
 
 ## Unreleased
 
+- Added Luck-shun30/crawlpass (audit): free AI-search readiness scanner with a live AI-crawler edge test and llms.txt and JSON-LD generators.
 - New banner with logos of AI engines (assets/logos), clickable AIRankWP link, badges and follow buttons.
 
 - Added README banner and social preview image (scripts/make_banner.py).
